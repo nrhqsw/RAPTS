@@ -1,7 +1,3 @@
-# DWL
-This is official Pytorch implementation of "Decouple and weight semi-supervised semantic segmentation of remote sensing images, " ISPRS, 2024."
-
-
 ## Datasets
 First, please organize your datasets according to the following structure with DeepGlobe_Landcover as an example:
 ```plaintext
